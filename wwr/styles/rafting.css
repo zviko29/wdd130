@@ -180,3 +180,78 @@ footer {
     padding: 3px;
     text-align: center;
 }
+
+/* Adding to contact*/
+
+.contact-info address {
+    font-style: normal;
+    margin-bottom: 1rem;
+}
+
+.map {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    border: none;
+}
+
+.team {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.team h3 {
+    flex-basis: 100%;
+}
+
+.team figure {
+    margin: 0;
+    text-align: center;
+}
+
+.team img {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    padding: 8px;
+    font: inherit;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+.contact-form fieldset {
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+.contact-form fieldset label {
+    display: block;
+}
+
+.contact-form button[type="submit"] {
+    padding: 12px 24px;
+    font: inherit;
+    font-weight: bold;
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.contact-form button[type="submit"]:hover,
+.contact-form button[type="submit"]:focus {
+    background-color: blue;
+}
